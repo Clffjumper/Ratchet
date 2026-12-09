@@ -1,0 +1,90 @@
+{
+ "note": "Safety hazard rules shared by the ML service (ml/nlp_engine.py) and the server (server/hazards.ts). A rule matches lower-case text; a match is ignored when a negation word ('no', 'not', 'without'...) comes just before it. Edit here once and both sides change.",
+ "negation": "\\b(no|not|without|never|nothing|isn'?t|aren'?t|doesn'?t|don'?t|neither|nor)\\b(\\s+\\w+){0,2}\\s*$",
+ "hazards": [
+  {
+   "label": "sparking",
+   "pattern": "\\bspark(s|ing|ed)?\\b"
+  },
+  {
+   "label": "exposed or live wires",
+   "pattern": "\\b(exposed|bare|hanging|live|open|loose)\\s+(electric\\w*\\s+)?wir(e|es|ing)\\b|\\bwires?\\s+(are\\s+)?(hanging|sticking|coming)\\s+out\\b|\\bwires?\\s+(is|are)\\s+(visible|exposed)\\b"
+  },
+  {
+   "label": "electric shock",
+   "pattern": "\\b(electric(al)?\\s+shock|electrocut\\w*|got\\s+a\\s+shock|gives?\\s+(me\\s+|us\\s+|a\\s+)?(an?\\s+)?shock|shock\\s+when)"
+  },
+  {
+   "label": "burning smell",
+   "pattern": "\\b(burning|burnt|burned)\\s+(smell|odou?r)|smell\\w*\\s+(like\\s+|of\\s+)?(something\\s+|it\\s+is\\s+)?(is\\s+)?(burn\\w*|smok\\w*)|smells?\\s+like\\s+burn"
+  },
+  {
+   "label": "smoke or fire",
+   "pattern": "\\b(smok(e|ing)|caught\\s+fire|catching\\s+fire|on\\s+fire|fire\\s+(broke|started)|flames?)\\b"
+  },
+  {
+   "label": "short circuit",
+   "pattern": "\\bshort[\\s-]?circuit\\w*\\b"
+  },
+  {
+   "label": "melted parts",
+   "pattern": "\\bmelt(ed|ing)\\b"
+  },
+  {
+   "label": "overheating",
+   "pattern": "\\boverheat\\w*\\b"
+  },
+  {
+   "label": "water near electrics",
+   "pattern": "(water|leak\\w*|flood\\w*|pour\\w*|seep\\w*)[^.]{0,50}(switch\\s?board|socket|electrical\\s+(panel|board|box)|panel|wiring|plug\\s+point|power\\s+point)|(switch\\s?board|socket|electrical\\s+(panel|board|box)|wiring)[^.]{0,50}(wet|water|flood\\w*|leak\\w*)"
+  },
+  {
+   "label": "structural failure",
+   "pattern": "\\b(collaps\\w*|about\\s+to\\s+fall|(may|might|could|will)\\s+fall|falling\\s+(down|off)|pieces\\s+(are\\s+)?falling|plaster\\s+fell|ceiling\\s+fell|sagging|leaning|looks\\s+unsafe|unsafe)\\b"
+  },
+  {
+   "label": "serious crack",
+   "pattern": "\\b(wide|large|big|deep|diagonal)\\s+(diagonal\\s+)?cracks?\\b|\\bexposed\\s+(rusted\\s+)?rebar\\b|\\b(rusted\\s+)?(steel\\s+bars?|rebar)\\s+(is\\s+|are\\s+)?(visible|exposed)\\b|\\bconcrete\\s+(has\\s+)?(fallen|falling|fell|came|coming)\\s+(off|down)\\b|\\bcrack\\w*\\s+(is\\s+)?(widening|bending)\\b|\\bbending\\b"
+  },
+  {
+   "label": "gas leak",
+   "pattern": "\\bgas\\s+(leak\\w*|smell)\\b"
+  },
+  {
+   "label": "sewage or health hazard",
+   "pattern": "\\b(sewage|health\\s+(hazard|risk)|dead\\s+rodents?)\\b"
+  },
+  {
+   "label": "open manhole",
+   "pattern": "\\b(open\\s+manhole|manhole\\s+cover\\b[^.]{0,30}\\b(missing|open|removed)|manhole\\b[^.]{0,30}\\bopen)"
+  },
+  {
+   "label": "broken glass",
+   "pattern": "\\b(broken\\s+glass|glass\\s+shards?|glass\\s+(pane\\s+)?(at\\s+head|fell)|sharp\\s+(pieces|glass|shards)|glass[^.]{0,25}\\bbroken\\b[^.]{0,60}\\b(sharp|pieces|shards))\\b"
+  },
+  {
+   "label": "chemical spill",
+   "pattern": "\\bchemical\\s+spill\\b"
+  },
+  {
+   "label": "person trapped",
+   "pattern": "\\b(stuck|trapped)\\s+(inside|with\\s+people|between\\s+floors)|people\\s+(are\\s+)?(stuck|trapped)\\b"
+  },
+  {
+   "label": "blocked fire exit",
+   "pattern": "\\bfire\\s+exit\\b[^.]{0,40}(block\\w*|chain\\w*|lock\\w*)|(block\\w*|chain\\w*|lock\\w*)[^.]{0,40}\\bfire\\s+exit\\b"
+  },
+  {
+   "label": "injury risk",
+   "pattern": "\\b(injur\\w*|hurt|sharp\\s+(broken\\s+)?edges?|jagged|cut\\s+(people|students)|nearly\\s+hurt)\\b"
+  },
+  {
+   "label": "dangerous animal",
+   "pattern": "\\bsnake\\b"
+  },
+  {
+   "label": "falling tree",
+   "pattern": "\\btree\\s+(branch\\s+)?(about\\s+to|may|might)\\s+fall\\b"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+  "model": "MobileNetV3-Small (ImageNet-pretrained, fine-tuned)",
+  "classes": [
+    "crack",
+    "no_crack"
+  ],
+  "data": "SDNET2018 sample + CCIC sample (1500 per class)",
+  "images": {
+    "train": 5040,
+    "val": 1080,
+    "sdnet_test": 630,
+    "ccic_test": 450
+  },
+  "epochs": 16,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5133,
+      "train_acc": 0.7391,
+      "val_acc": 0.8509
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4118,
+      "train_acc": 0.819,
+      "val_acc": 0.8833
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3822,
+      "train_acc": 0.8437,
+      "val_acc": 0.8167
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3783,
+      "train_acc": 0.8448,
+      "val_acc": 0.8833
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3806,
+      "train_acc": 0.8425,
+      "val_acc": 0.875
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3719,
+      "train_acc": 0.849,
+      "val_acc": 0.8907
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3643,
+      "train_acc": 0.8607,
+      "val_acc": 0.8963
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3534,
+      "train_acc": 0.8643,
+      "val_acc": 0.8972
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3451,
+      "train_acc": 0.871,
+      "val_acc": 0.8889
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3317,
+      "train_acc": 0.877,
+      "val_acc": 0.9009
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3269,
+      "train_acc": 0.8768,
+      "val_acc": 0.9065
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.322,
+      "train_acc": 0.8794,
+      "val_acc": 0.9056
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.3095,
+      "train_acc": 0.8915,
+      "val_acc": 0.913
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.3044,
+      "train_acc": 0.8931,
+      "val_acc": 0.913
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2967,
+      "train_acc": 0.897,
+      "val_acc": 0.9148
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.2951,
+      "train_acc": 0.8976,
+      "val_acc": 0.9167
+    }
+  ],
+  "val_accuracy": 0.9167,
+  "temperature": 0.824,
+  "test": {
+    "accuracy": 0.8381,
+    "crack_precision": 0.8685,
+    "crack_recall": 0.7968,
+    "f1": 0.8311,
+    "confusion": {
+      "tp": 251,
+      "fp": 38,
+      "fn": 64,
+      "tn": 277
+    }
+  },
+  "ccic_test": {
+    "accuracy": 0.9978,
+    "crack_precision": 1.0,
+    "crack_recall": 0.9956,
+    "f1": 0.9978,
+    "confusion": {
+      "tp": 224,
+      "fp": 0,
+      "fn": 1,
+      "tn": 225
+    }
+  },
+  "live_model_before": {
+    "sdnet_test": {
+      "accuracy": 0.8333,
+      "crack_precision": 0.8646,
+      "crack_recall": 0.7905,
+      "f1": 0.8259,
+      "confusion": {
+        "tp": 249,
+        "fp": 39,
+        "fn": 66,
+        "tn": 276
+      }
+    },
+    "ccic_test": {
+      "accuracy": 0.9556,
+      "crack_precision": 0.9362,
+      "crack_recall": 0.9778,
+      "f1": 0.9565,
+      "confusion": {
+        "tp": 220,
+        "fp": 15,
+        "fn": 5,
+        "tn": 210
+      }
+    }
+  },
+  "replaced_live_model": true,
+  "minutes": 14.7,
+  "note": "'test' is the SDNET test split (different source photos than training), the fair score. CCIC test may share source photos with training: optimistic."
+}

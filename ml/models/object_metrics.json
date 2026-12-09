@@ -1,0 +1,59 @@
+{
+  "model": "YOLOv8n fine-tuned",
+  "classes": [
+    "bulb",
+    "fan",
+    "tube_light",
+    "chair",
+    "sofa",
+    "table"
+  ],
+  "epochs_run": 40,
+  "early_stopping": false,
+  "image_size": 416,
+  "minutes": 7.5,
+  "val": {
+    "map50": 0.765,
+    "precision": 0.916,
+    "recall": 0.737
+  },
+  "test": {
+    "map50": 0.776,
+    "map50_95": 0.653,
+    "precision": 0.902,
+    "recall": 0.76,
+    "per_class": {
+      "bulb": {
+        "precision": 0.708,
+        "recall": 0.105,
+        "map50": 0.133
+      },
+      "fan": {
+        "precision": 0.848,
+        "recall": 0.776,
+        "map50": 0.821
+      },
+      "tube_light": {
+        "precision": 0.895,
+        "recall": 0.676,
+        "map50": 0.703
+      },
+      "chair": {
+        "precision": 0.989,
+        "recall": 1.0,
+        "map50": 1.0
+      },
+      "sofa": {
+        "precision": 0.983,
+        "recall": 1.0,
+        "map50": 1.0
+      },
+      "table": {
+        "precision": 0.992,
+        "recall": 1.0,
+        "map50": 1.0
+      }
+    }
+  },
+  "note": "Scored on photos the model never saw (split by source photo). Small dataset: treat as indicative."
+}

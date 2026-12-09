@@ -1,0 +1,129 @@
+{
+  "rows": 1732,
+  "train_rows": 1391,
+  "test_rows": 341,
+  "split": "by template (unseen wordings in test)",
+  "category_accuracy": 0.9971,
+  "severity_accuracy": 0.9677,
+  "severity_major_vs_minor_confusions": 0.0323,
+  "category_report": {
+    "Carpentry": {
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.9887640449438202,
+      "support": 45.0
+    },
+    "Civil / Structural": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "Civil Maintenance": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "Cleaning / Sanitation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 39.0
+    },
+    "Electrical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "Furniture": {
+      "precision": 0.9767441860465116,
+      "recall": 1.0,
+      "f1-score": 0.9882352941176471,
+      "support": 42.0
+    },
+    "IT / Networking": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 29.0
+    },
+    "Mechanical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 29.0
+    },
+    "Other": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "Plumbing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 32.0
+    },
+    "accuracy": 0.9970674486803519,
+    "macro avg": {
+      "precision": 0.9976744186046511,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9976999339061468,
+      "support": 341.0
+    },
+    "weighted avg": {
+      "precision": 0.9971356475482507,
+      "recall": 0.9970674486803519,
+      "f1-score": 0.9970682239748183,
+      "support": 341.0
+    }
+  },
+  "severity_report": {
+    "Major": {
+      "precision": 0.9752066115702479,
+      "recall": 0.979253112033195,
+      "f1-score": 0.9772256728778468,
+      "support": 241.0
+    },
+    "Minor": {
+      "precision": 0.9494949494949495,
+      "recall": 0.94,
+      "f1-score": 0.9447236180904522,
+      "support": 100.0
+    },
+    "accuracy": 0.967741935483871,
+    "macro avg": {
+      "precision": 0.9623507805325987,
+      "recall": 0.9596265560165975,
+      "f1-score": 0.9609746454841495,
+      "support": 341.0
+    },
+    "weighted avg": {
+      "precision": 0.9676665347153217,
+      "recall": 0.967741935483871,
+      "f1-score": 0.9676942785120419,
+      "support": 341.0
+    }
+  },
+  "severity_confusion": {
+    "labels": [
+      "Minor",
+      "Major"
+    ],
+    "matrix": [
+      [
+        94,
+        6
+      ],
+      [
+        5,
+        236
+      ]
+    ]
+  },
+  "trained_at": "2026-12-09 10:06:45",
+  "data_note": "Starter data is synthetic; accuracy on real complaints will be lower."
+}

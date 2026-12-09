@@ -1,0 +1,19 @@
+# Ratchet report analyser (runs offline). CPU-only PyTorch:
+#   py -m venv ml\.venv
+#   ml\.venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   ml\.venv\Scripts\python.exe -m pip install -r ml\requirements.txt
+# Tested with Python 3.14 on Windows 11.
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+pillow==13.0.0
+numpy==2.5.4
+scikit-learn==1.9.1
+pandas==3.1.2
+joblib==1.6.0
+ultralytics==8.4.224   # object detector (fans, sockets...); optional: without it the service still runs
+pyyaml==6.0.4
+httpx==0.29.0   # only for test_service.py
+
+# Optional: lets the photo check name fans and tube lights when the detector finds nothing (downloads ~350 MB on first use)
+# open_clip_torch

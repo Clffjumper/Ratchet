@@ -1,0 +1,5 @@
+{
+  "LH.glb": { "prefix": "LH", "from": 1, "to": 8, "digits": 3 },
+  "pc_lAB_1.glb": ["PC_1"],
+  "StaffRoom_1.glb": ["StaffRoom_1"]
+}

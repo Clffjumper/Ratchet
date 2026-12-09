@@ -1,0 +1,31 @@
+node_modules/
+dist/
+data/
+.env
+*.log
+test-data*/
+
+# Python / ML
+ml/.venv/
+.venv/
+__pycache__/
+*.pyc
+ml/runs/
+runs/
+ml/models/backup/
+ml/models_before_usb_*/
+ml/models/candidates/
+ml/*.log
+ml/*.err
+ml/models/*.log
+*.pt
+!ml/models/object_detector.pt
+
+# Datasets (large, downloaded from Roboflow / SDNET; see ml/README.md to rebuild)
+ML_Dataset/*
+!ML_Dataset/complaints.csv
+
+# Local copies of the database and private settings
+data-backup-*/
+.claude/
+.vscode/
